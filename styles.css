@@ -1,6 +1,3 @@
-/* =========================================================
-   1. ROOT VARIABLES
-========================================================= */
 :root{
   --primary: #616569;
   --accent: #0000FF;
@@ -127,6 +124,9 @@ p{
   font-size:18px;
 }
 
+.hero h1{
+font-size: 43px;
+}
 
 /* =========================================================
    5.5 BELOW HERO NAVIGATION
@@ -274,7 +274,6 @@ p{
   text-align: center;
 }
 
-
 /* INTERNAL LINKING */
 .internal-links{
   color:var(--primary);
@@ -312,7 +311,6 @@ p{
   box-shadow: var(--shadow-hover);
   transition: 0.3s ease;
 }
-
 
 /* =========================================================
    8. GRID & CARD SYSTEM
@@ -374,6 +372,7 @@ p{
 .final-cta .btn{
   background:var(--accent);
   color:var(--white);
+  padding: 7px;
 }
 
 
