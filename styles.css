@@ -198,6 +198,7 @@ font-size: 43px;
   margin-top:10px;
 }
 
+
 .nav-accordion summary{
   display:flex;
   justify-content:space-between;
@@ -243,7 +244,7 @@ font-size: 43px;
 .btn{
   display:inline-block;
   margin-top:20px;
-  padding:14px 28px;
+  padding:6px 12px;
   background:var(--accent);
   color:var(--white);
   font-weight:600;
